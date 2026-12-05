@@ -1,0 +1,12 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA & Smart Tomcat
+.idea/
+.smarttomcat/
+*.iml
+
+# OS / Logs
+.DS_Store
+Thumbs.db
+*.log
